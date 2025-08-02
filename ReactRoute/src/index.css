@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #3B8C47; /* Your website's main color */
+  --secondary-color: #3b82f6; /* Optional: secondary color */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

@@ -1,0 +1,54 @@
+.naac-layout {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9fb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.naac-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.naac-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tab-link {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #34495e;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-color: #ecf0f1;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.tab-link:hover {
+  background-color: #dfe6e9;
+  color: #2c3e50;
+}
+
+.tab-link.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.naac-content {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}

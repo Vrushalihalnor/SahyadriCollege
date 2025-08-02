@@ -1,0 +1,165 @@
+.exam-page {
+  font-family: 'Poppins', sans-serif;
+  color: #1e293b;
+}
+
+/* HERO */
+.exam-hero {
+  background: url('./assets/campus.jpg') center/cover no-repeat;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+/* QUICK INFO CARDS */
+.exam-quickinfo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 60px 10%;
+  background: #f9fafb;
+}
+
+.info-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.info-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+/* ABOUT */
+.exam-about {
+  padding: 60px 15%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.exam-about h2 {
+  font-size: 2.2rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.exam-about p {
+  font-size: 1.1rem;
+  color: #1e293b;
+  line-height: 1.8;
+}
+
+/* TIMELINE */
+.exam-timeline {
+  padding: 60px 10%;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.exam-timeline h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.timeline-step {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.timeline-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+/* GALLERY */
+.exam-gallery {
+  padding: 60px 10%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.exam-gallery h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* LIGHTBOX */
+.lightbox {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
+}
+
+.lightbox img {
+  max-width:90%;
+  max-height:90%;
+  border-radius:8px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,157 @@
+.hostel-section {
+  padding: 40px 20px;
+  background: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hostel-title {
+  color: var(--primary-color);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.hostel-line {
+  border: none;
+  border-top: 2px solid var(--primary-color);
+  width: 250px;
+  margin: 0 auto 30px;
+}
+
+.hostel-description {
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: 40px;
+  padding: 0 10px;
+  color: #333;
+}
+.committee-section {
+  margin-top: 30px;
+  padding: 0 10px;
+}
+
+.committee-title {
+  font-weight: bold;
+  color: var(--primary-color);
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.committee-grid {
+  margin-top: 10px;
+}
+
+.committee-card {
+  border-left: 5px solid var(--primary-color);
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.committee-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.committee-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+.hostel-gallery {
+  margin-top: 60px;
+  padding: 0 10px;
+}
+
+.gallery-heading {
+  font-size: 22px;
+  color: var(--primary-color);
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+.gallery-line {
+  border: none;
+  border-top: 2px solid var(--primary-color);
+  width: 180px;
+  margin-bottom: 30px;
+}
+
+.gallery-card {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.gallery-card:hover {
+  transform: scale(1.03);
+}
+
+.gallery-image {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+.facility-section {
+  padding: 30px 10px;
+  margin-top: 50px;
+}
+
+.facility-card {
+  background-color: #f9fdf9;
+  border: 1px solid #d0e6d5;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 8px;
+  height: 100%;display: flex; align-items: flex-start; flex-direction: column;
+  transition: box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+  box-shadow: 0 6px 16px rgba(59, 140, 71, 0.2);
+}
+
+.facility-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 6px;
+}
+
+.facility-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 15.5px;
+  color: #333;
+}
+
+.facility-list li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.facility-list li i {
+  margin-right: 10px;
+  color: var(--primary-color);
+  min-width: 20px;
+  text-align: center;
+  margin-top: 3px;
+}
+.facility-list li ul {
+  list-style: disc inside;
+  margin-left: 25px;
+  padding-left: 5px;
+  margin-top: 5px;
+}
+@media (max-width: 768px) {
+  .facility-card {
+    margin-bottom: 20px;
+  }
+}

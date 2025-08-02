@@ -1,0 +1,29 @@
+.inspiration-hero {
+  height:300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  position: relative; color: var(--primary-color);
+}
+
+.inspiration-overlay { width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 50px;
+  border-radius: 8px;
+}
+
+.inspiration-hero h1 {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.inspiration-hero p {
+  margin-top: 15px;
+  color: #e0e0e0;
+  font-size: 18px;
+  font-style: italic;
+}

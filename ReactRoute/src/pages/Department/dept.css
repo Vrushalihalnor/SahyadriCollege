@@ -1,0 +1,60 @@
+/* Wrapper for entire section */
+.dept-knowledge-wrapper {
+  background: white;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border: none;
+  outline: none;
+}
+
+/* Heading */
+.dept-heading {
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Container for all cards */
+.dept-accordion-container {
+  width: 100%;
+  padding: 0 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Individual card styling */
+.dept-card {
+  width: 100%;
+  border-radius: 6px;
+  transition: box-shadow 0.3s ease;
+}
+
+.dept-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Stream heading inside card */
+.dept-stream {
+  color: var(--primary-color);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Department list */
+.dept-list {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+/* Department item */
+.dept-item {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 5px;
+}

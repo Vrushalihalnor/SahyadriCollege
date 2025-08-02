@@ -1,0 +1,277 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+  color: #222;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+.contactBtn {
+  padding: 10px 20px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contactBtn:hover {
+  background: #b72d36;
+}
+
+/* Hero Section */
+.hero {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.heroOverlay {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 50px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.heroOverlay h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.heroOverlay p {
+  margin-top: 10px;
+  color: #d6d6d6;
+}
+
+/* About Section */
+.aboutSection {
+  display: flex;
+  gap: 2rem;
+  padding: 4rem 0;
+  flex-wrap: wrap;
+}
+
+.aboutImage img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.aboutText {
+  flex: 1;
+}
+
+.aboutText h4 {
+  color: var(--primary-color);;
+  font-size: 18px;
+}
+
+.aboutText h2 {
+  font-size: 36px;
+  margin: 10px 0;
+  color: #222;
+}
+
+.aboutText p {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+/* Skills Section */
+.skillsSection {
+  padding: 4rem 0;
+  text-align: center;
+  background: #f8fdf8;
+  border-radius: 10px;
+}
+
+.skillsBars {
+  margin: 2rem 0;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skillName {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.progressBar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+}
+
+.progress {
+  height: 8px;
+  background: var(--primary-color);;
+  border-radius: 4px;
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 3rem auto;
+}
+
+.stats > div {
+  text-align: center;
+  margin: 1rem;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stats h3 {
+  font-size: 36px;
+  color: #e63946;
+}
+
+.stats p {
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.statIcon {
+  font-size: 40px;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+/* Call to Action */
+.ctaSection {
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 0;
+  text-align: center;
+}
+
+.ctaOverlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 8px;
+}
+
+.ctaOverlay h4 {
+  color: #fff;
+  font-size: 20px;
+}
+
+.ctaOverlay h2 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: #fff;
+}
+
+/* Gallery Section */
+.gallerySection {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.gallerySection h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.galleryList {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.galleryItem {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.galleryItem:hover {
+  transform: translateY(-5px);
+}
+
+.galleryImage img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.galleryInfo {
+  text-align: left;
+  flex: 1;
+}
+
+.galleryInfo h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.galleryInfo p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .aboutSection {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .galleryItem {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .galleryImage img {
+    width: 100%;
+    height: auto;
+  }
+
+  .galleryInfo {
+    text-align: center;
+  }
+}

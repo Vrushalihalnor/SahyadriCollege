@@ -1,0 +1,54 @@
+.rti-container {
+  padding: 40px 20px;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.rti-heading {
+  text-align: center;
+  font-size: 28px;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.subheading {
+  font-size: 20px;
+  color: var(--primary-color);
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.rti-text {
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.rti-text a {
+  color: orange;
+  text-decoration: none;
+}
+
+.rti-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.rti-table th, .rti-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.rti-table th {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.rti-table td em {
+  font-size: 14px;
+  color: #555;
+}

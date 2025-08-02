@@ -1,0 +1,48 @@
+.library-activity-section {
+  /* background-color: #e6f4ea; light green background */
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.section-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary-color); /* darker green heading */
+  position: relative;
+}
+
+.library-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--primary-color); /* medium green title */
+}
+
+.library-description {
+  font-size: 1rem;
+  color: #333; /* consistent green text */
+}
+
+.library-image {
+  border: 3px solid #a5d6a7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2);
+  border-radius: 10px;
+}
+
+.library-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(56, 142, 60, 0.3);
+}
+.library-button {
+  /* background-color: #4caf50; */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.library-button:hover {
+  /* background-color: #388e3c; */
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "title": "B.Tech",
+    "image": "../../public/btech.webp"
+  },
+  {
+    "title": "BBA",
+    "image": "../../public/bba.webp"
+  },
+  {
+    "title": "B.Des.",
+    "image": "../../public/bdes.webp"
+  },
+  {
+    "title": "BFA (Applied Arts)",
+    "image": "../../public/bfa.webp"
+  },
+  {
+    "title": "BCA.Science",
+    "image": "../../public/bca-science.webp"
+  },
+   {
+    "title": "B.COM",
+    "image": "../../public/bcom.webp"
+  },
+  {
+    "title": "B.Tech(Direct Second Year lateral Entry)After 3 Years Engineering Diploma",
+    "image": "../../public/btech-direct-3year.webp"
+  },
+  {
+    "title": "Integrated Business Management(BBA+MBA)",
+     "image": "../../public/hospitality-img.webp"
+  },
+  {
+    "title": "Integrated B.Tech after 10th",
+    "image": "../../public/b-com-img.webp"
+  },
+   {
+    "title": "Integrated B.Tech-M.Tech in Mechanical Engineering with AI",
+    "image": "../../public/btech-mtech.webp"
+  },
+  {
+    "title": "B.Pharm",
+    "image": "../../public/pharm-img.webp"
+  },
+  {
+    "title": "Pharm.D",
+     "image": "../../public/D-pharm.webp"
+  },
+  {
+    "title": "B.Pharm(2nd Year lateral Entry)After 2 Years Pharmacy Diploma",
+     "image": "../../public/b-pharm-second-year.webp"
+  },
+  {
+    "title": "M.Cs.Computer Science",
+    "image": "../../public/bscComputerScience.webp"
+  },
+   {
+    "title": "B.Sc.Economics",
+    "image": "../../public/econommics-img.webp"
+  },
+  {
+    "title": "B.Sc.(Applied Statistics and Data Analytics)",
+     "image": "../../public/bcom.webp"
+  },
+  {
+    "title": "B.Sc.Physics",
+     "image": "../../public/bsc-physics.webp"
+  },
+  {
+    "title": "B.Sc.Chemistry",
+     "image": "../../public/bsc-chen.webp"
+  },
+  {
+    "title": "B.Sc.Integrated M.Sc.Biotechnology",
+     "image": "../../public/msc-microbiology.webp"
+  }
+]

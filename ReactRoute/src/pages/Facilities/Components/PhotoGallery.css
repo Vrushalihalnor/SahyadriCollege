@@ -1,0 +1,33 @@
+.photo-gallery {
+  margin-top: 60px;
+  padding: 0 20px;
+}
+
+.gallery-heading {
+  font-size: 24px;
+  color: var(--primary-color);
+  font-weight: bold;
+  text-align: left;
+}
+
+.gallery-line {
+  border: 0;
+  border-top: 2px solid var(--primary-color);
+  width: 180px;
+  margin: 0 0 30px;
+}
+
+.gallery-card {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.gallery-card:hover {
+  transform: scale(1.02);
+}
+
+.gallery-image {
+  height: 200px;
+  object-fit: cover;
+}

@@ -1,0 +1,40 @@
+.sidebarContainer {
+  width: 100%;
+  background: linear-gradient(to bottom, var(--primary-color), var(--primary-color));
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+
+  ul {
+    list-style: none;
+
+    li {
+      margin-bottom: 12px;
+
+      a {
+        display: block;
+        text-decoration: none;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        font-size: 16px;
+
+        &:hover {
+          background-color: var(--primary-color);
+          font-weight: bold;
+          letter-spacing: 0.5px;
+        }
+      }
+
+      &.active {
+        a {
+          background-color: var(--primary-color);
+          font-weight: bold;
+          letter-spacing: 0.5px;
+        }
+      }
+    }
+  }
+}

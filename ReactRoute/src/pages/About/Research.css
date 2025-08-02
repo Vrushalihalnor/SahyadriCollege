@@ -1,0 +1,127 @@
+/* Full page */
+.research-page {
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  background: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+  width: 95%;
+  max-width: 1400px;
+  margin: 40px auto;
+}
+
+/* Filter Box */
+.filter-box {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.filter-box input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.filter-box input:focus {
+  border-color: var(--primary-color);
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  background: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+thead {
+  background: var(--primary-color);
+  color: white;
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8f8f8;
+}
+
+tbody tr:hover {
+  background: #eaf4eb;
+  transition: 0.2s;
+}
+
+/* Status Badge */
+.status {
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status.completed {
+  background: var(--primary-color);
+  color: white;
+}
+
+.status.progress {
+  background: #f39c12;
+  color: white;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .filter-box input {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  th,
+  td {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

@@ -1,0 +1,46 @@
+.admission-container {
+  padding: 1rem;
+}
+
+.admission-image {
+  padding: 1.25rem;
+  margin: 1.25rem auto;
+  display: block;
+  border-top: 2px solid #155e75;
+  border-radius: 0.75rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.highlight-text {
+  font-weight: bold;
+  padding-top: 1.25rem;
+  font-size: 1.5rem;
+  color: #facc15;
+  text-align: center;
+}
+
+
+@media (min-width: 640px) {
+  .admission-container {
+    padding: 2rem;
+  }
+
+  .highlight-text {
+    font-size: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .admission-container {
+    padding: 3rem;
+  }
+
+  .highlight-text {
+    font-size: 2rem;
+  }
+
+  .admission-image {
+    max-width: 70%;
+  }
+}

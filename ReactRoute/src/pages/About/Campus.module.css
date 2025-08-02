@@ -1,0 +1,181 @@
+/* Campus.module.css */
+
+.campusPage {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: #fdfdfd;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.heroOverlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 8px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #d6d6d6;
+}
+
+.campusOverview {
+  display: flex;
+  gap: 2rem;
+  padding: 4rem 0;
+  flex-wrap: wrap;
+}
+
+.overviewText {
+  flex: 1;
+}
+
+.overviewText h2 {
+  color: #e63946;
+}
+
+.overviewImage img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.facilities {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.facilityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.facilityCard {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.facilityCard:hover {
+  transform: translateY(-5px);
+}
+
+.facilityIcon {
+  font-size: 40px;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.campusGallery {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.galleryGrid img {
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.galleryGrid img:hover {
+  transform: scale(1.05);
+}
+
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.ctaSection {
+  padding: 6rem 0;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.ctaOverlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.ctaOverlay h2,
+.ctaOverlay p {
+  color: #fff;
+}
+
+.contactBtn {
+  padding: 12px 24px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contactBtn:hover {
+  background: #b72d36;
+}
+
+@media (max-width: 900px) {
+  .campusOverview {
+    flex-direction: column;
+    text-align: center;
+  }
+}

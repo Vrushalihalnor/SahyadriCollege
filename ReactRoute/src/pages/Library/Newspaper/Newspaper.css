@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* === MAIN CONTAINER === */
+.app-container {
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  min-height: 100vh;
+  
+}
+
+/* === HEADER SECTION === */
+.LibraryHead {
+  width: 100%;
+  height: 200px;
+  padding-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 0px 0px 20px 20px;
+  background-image:  url('../../public/news.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  position: relative;
+  gap: 10px;
+}
+
+.LibraryHead::after {
+  height: 200px;
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 0px 0px 20px 20px;
+  z-index: 0;
+}
+
+.LibraryHead h1 {
+  z-index: 1;
+  position: relative;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* === SEARCH BAR === */
+.search {
+  width: 100%;
+  padding-left: 300px;
+  z-index: 1;
+  position: relative;
+}
+
+.search label {
+  font-size: 20px;
+  color: white;
+  margin-right: 10px;
+}
+
+.search-bar {
+  width: 50%;
+  padding: 10px;
+  margin: 20px 0;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: rgba(255, 255, 255, 0.365);
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.search-bar::placeholder {
+  color: #eee;
+}
+
+/* === LAYOUT BELOW HEADER === */
+.below {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 20px;
+  padding: 30px;
+  min-height: 500px;
+  background-color: #f9fafb;
+}
+
+/* === SIDEBAR === */
+.sidebar-container {
+  width: 20%;
+  background: linear-gradient(to bottom, var(--primary-color), #ECF69E);
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-container ul {
+  list-style: none;
+}
+
+.sidebar-container li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  font-size: 16px;
+}
+
+.sidebar-container li:hover,
+.sidebar-container li.active {
+  background-color: var(--primary-color);
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* === MAIN CONTENT AREA === */
+.right {
+  flex: 1;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.right-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.gray {
+  background-color: #e5e7eb;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 15px 0;
+  padding: 25PX;
+}
+
+/* === UTILITIES === */
+.break {
+  /* border-top: 1px solid #ccc; */
+  /* margin: 20px 0; */
+}
+
+.th {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* === NEWSPAPER BOXES === */
+.newspaper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.newspaper-box {
+  background-color: #ffffff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  color: #1f2937;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.newspaper-box:hover {
+  transform: translateY(-2px);
+  background-color: #f3f4f6;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .below {
+    flex-direction: column;
+  }
+
+  .sidebar-container,
+  .right {
+    width: 100%;
+    margin: 0;
+  }
+
+  .search {
+    padding-left: 20px;
+  }
+
+  .search-bar {
+    width: 80%;
+  }
+}

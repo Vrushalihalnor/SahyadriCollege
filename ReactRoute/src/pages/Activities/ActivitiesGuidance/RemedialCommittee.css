@@ -1,0 +1,78 @@
+.remedial-container {
+  padding: 40px 20px;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.remedial-title {
+  font-size: 24px;
+  color: teal;
+  text-align: center;
+}
+
+.remedial-underline {
+  border: none;
+  border-top: 2px solid teal;
+  width: 100px;
+  margin: 10px auto 30px;
+}
+
+.remedial-construction-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+.remedial-construction-card img{
+ height: 300px;width: 100%;
+}
+.remedial-construction-img {
+  max-width: 100%;
+  height: auto;
+  width: 250px;
+}
+
+.committee-section {
+  border: 1px solid #ccc;
+  padding: 20px; height: 350px;
+}
+
+.committee-title {
+  font-size: 20px;
+  color: teal;
+  margin-bottom: 20px;
+  border-bottom: 2px solid teal;
+  padding-bottom: 5px; 
+}
+
+.committee-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px; padding-top:15px ;
+}
+
+.committee-card {
+  text-align: center;
+  width: 200px; height: 200px; width:200px;
+}
+
+.committee-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.committee-name {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.committee-caption {
+  font-size: 14px;
+  color: #555;
+}

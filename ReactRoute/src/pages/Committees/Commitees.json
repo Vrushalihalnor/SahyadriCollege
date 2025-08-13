@@ -1,0 +1,965 @@
+{
+  "committees": [
+    {
+      "name": "IQAC",
+      "subcommittees": [
+        "Quality Improvement Committee",
+        "Feed Back Committee",
+        "Research & Avishkar Committee"
+      ]
+    },
+    {
+      "name": "College Development Committee",
+      "subcommittees": [
+        "Purchase Committee",
+        "Infrastructure Committee",
+        "ICT, Workshop, Seminar Coordination Committee"
+      ]
+    },
+    {
+      "name": "Student Development & Welfare",
+      "subcommittees": [
+        "Student Development Committee",
+        "Gymkhana Committee",
+        "Women's Sexual Harassment Prevention Committee",
+        "Career Guidance & Counselling (Career Katta)"
+      ]
+    },
+    {
+      "name": "Academic & Cultural",
+      "subcommittees": [
+        "Science Association",
+        "College Magazine Committee",
+        "Educational Tour Committee",
+        "Yoga Committee"
+      ]
+    },
+    {
+      "name": "Administrative",
+      "subcommittees": [
+        "Admission Committee",
+        "Examination Committee",
+        "Time Table & Academic Calendar Committee",
+        "Library Committee",
+        "Discipline Committee"
+      ]
+    }
+  ],
+  "members": [
+    { "name": "Dr. Sudhir Bhaskarrao Tambe", "designation": "Management Representative", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Mr. Dattatray Ganpat Chaskar", "designation": "Management Representative", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Mr. Laxmanrao B. Kute", "designation": "Management Representative", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Mr. Namdev Kahandal", "designation": "Local Representative", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Dr. Dinanath Devram Patil", "designation": "Principal", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Dr. Laxman D. Ghaywat", "designation": "Co-ordinator", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Dr. Balasaheb Dada Wagh", "designation": "Vice Principal", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Mr. R.K. Manjul", "designation": "Assistant Coordinator", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Mr. Vilas Sitaram Kolhe", "designation": "Vice Principal", "photo": "https://via.placeholder.com/100", "subcommittee": "Quality Improvement Committee" },
+    { "name": "Dr. S. S. Borhade", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Purchase Committee" },
+    { "name": "Mr. G. J. Thorat", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Purchase Committee" },
+    { "name": "Dr. V. S. Kolhe", "designation": "Vice Principal", "photo": "https://via.placeholder.com/100", "subcommittee": "Purchase Committee" },
+    { "name": "Mr. Sachin Kolhe", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Purchase Committee" },
+    { "name": "Dr. S. P. Goskulwad", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Purchase Committee" },
+    { "name": "Mr. D. C. Pawar", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mrs. L.M. Mahale", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mr. T. S. Jadhav", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mr. G. A. Thorat", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Dr. P. B. Khaire", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mr. N.V. Nagare", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mr. M.V. Thakare", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "NSS & NCC Officer", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Mr. A. L. Pokale", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Discipline Committee" },
+    { "name": "Dr. P. B. Khaire", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Gymkhana Committee" },
+    { "name": "Mr. A. L. Pokale", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Gymkhana Committee" },
+    { "name": "Dr. K. R. Dhakane", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Gymkhana Committee" },
+    { "name": "Mr. S. P. Kadlag", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Gymkhana Committee" },
+    { "name": "Dr. S. T. Rahane", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Gymkhana Committee" },
+    { "name": "Dr. P. P. Sabale", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Miss. Vaishali Shinde", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Miss. A. N. Tamboli", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Police Station Representative", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Miss. Mohini Kashid", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Adv. Jyoti Malpani", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Women's Sexual Harassment Prevention Committee" },
+    { "name": "Mr. J.D. Dere (SWO)", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Dr. Ganesh Walunj", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Mr. P. M. Gaikwad", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Mr. Mahesh Hazare", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Mr. C. L. Shinde", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Mr. G. A. Thorat", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Dr. S. Y. Bramhne", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Mr. M. R. Satpute", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },
+    { "name": "Miss. Komal Mhaske", "designation": "Member", "photo": "https://via.placeholder.com/100", "subcommittee": "Student Development Committee" },{
+    "name": "Mr. V. R. Pande",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Miss. Anuja Abhale",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Dr. B.D. Wagh",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Miss. Sonam Sahane",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Mrs. L. M. Mahale",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Miss. Shaileja Borse",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  },
+  {
+    "name": "Mr. R. K. Manjul",
+    "designation": "Member",
+    "photo": "https://via.placeholder.com/100",
+    "subcommittee": "Science Association"
+  }, {
+      "name": "Mr. C. L. Shinde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Mrs. L.M. Mahale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Mrs. Rupali Kadam",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Mr. M. R. Satpute",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Miss. Komal Mhaske",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Miss. Pallavi Gadakh",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Miss. Mohini Kashid",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    },
+    {
+      "name": "Mr. Mangesh Pandharinath Jorvekar",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "College Magazine Committee"
+    }, {
+      "name": "Dr. S. D. Avhad",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Dr. S. C. Dandwate",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Dr. S. B. Borhade",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Dr. S. T. Rahane",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Dr. V. B. Bairagi",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Mr. G. A. Thorat",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    },
+    {
+      "name": "Dr. P. V. Nawale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Research & Avishkar Committee"
+    }, {
+      "name": "Mr. T. S. Jadhav",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Miss. Komal Mhaske",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Dr. P. P. Sabale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Miss. Vaishali Shinde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Dr. L. D. Ghyawat",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Mrs. Mohini Kashid",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Miss. S. A. Thitame",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Miss. Pallavi Gadakh",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Mr. N. T. Gunjal",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    },
+    {
+      "name": "Mrs. Arundhati Deshmukh",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "वाइसप्त मंडळ"
+    }, {
+      "name": "Mr. V. R. Pande",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Y.C.M.O.U. Nashik - Study Center"
+    },
+    {
+      "name": "Mr. Suresh Shinde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Y.C.M.O.U. Nashik - Study Center"
+    },
+    {
+      "name": "Mr. Amol Table",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Y.C.M.O.U. Nashik - Study Center"
+    },{
+      "name": "Mr. R.K. Manjul",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Smita Antre",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Pallavi Waghmare",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Mr. Santosh Bharaskar",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Sunita Punde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Pratibha Dhongde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Poonam Kanhore",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Poonam Kotkar",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    },
+    {
+      "name": "Miss. Sweta Ekanath Jambukar",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "ICT, Workshop, Seminar Conferences Coordination Committee"
+    }, {
+      "name": "Mr. V. R. Pande",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Miss. Supriya Dengale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Mr. Rahul Kadam",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Mr. S. D. Bhor",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Mr. Mahesh Hajare",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Mr. Nanasaheb Gunjal",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },
+    {
+      "name": "Miss. Nirmala Wakhure",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Environmental Awareness Course"
+    },{
+      "name": "Mr. P. M. Gaikwad",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Educational Tour Committee"
+    },
+    {
+      "name": "Miss. Nilofar Tamboli",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Educational Tour Committee"
+    },
+    {
+      "name": "Mr. P. B. Mande",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Educational Tour Committee"
+    },
+    {
+      "name": "Mr. Mahesh B. Gunjal",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Educational Tour Committee"
+    }, {
+      "name": "Dr. S.D. Avhad",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Miss. Mohini Kashid",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Dr. V. B. Bairagi",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Dr. L.D. Ghaywat",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Miss. Monika Ambre",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Dr. P.B. Khaire",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    },
+    {
+      "name": "Dr. V.S. Kolhe",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Library Committee"
+    }, {
+      "name": "Dr. V.S. Kolhe",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Mr. G. A. Thorat",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Mr. J. D. Dere",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Dr. B. D. Wagh",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Dr. V. B. Bairagi",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Mr. Rahul Kadam",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Dr. S.S. Borhade",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Dr. P.V. Nawale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Miss. Varsha Savant",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Mr. M.V. Thakare",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },
+    {
+      "name": "Mr. C. L. Shinde",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Admission Committee"
+    },{
+      "name": "Mr. M. V. Jadhav.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. J. D. Dere.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Dr. T. B. Rajdeo.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. M. V. Thakare.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. T. S. Jadhav.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. Sachin Dorge.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. S. B. Surve.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Miss. Priyanka Hase",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },  {
+      "name": "Mr. M. V. Jadhav.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. J. D. Dere.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Dr. T. B. Rajdeo.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. M. V. Thakare.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. T. S. Jadhav.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. Sachin Dorge.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. S. B. Surve.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Miss. Priyanka Hase",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Time Table & Academic Calendar Committee"
+    },
+    {
+      "name": "Mr. N. D. Dighe.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Dr. L.D. Ghaywat.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Miss. L.M. Mahale.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Dr. Prof. B.D. Wagh.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Miss. S. A. Thitame.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Miss. Swati Thube.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Mr. S. B. Surve.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Mr. Gorkshnath Hase.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Miss. Vaishali Shinde.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },
+    {
+      "name": "Mr. Sagar Rajendra Gosavi.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "N.S.S."
+    },{
+      "name": "Mr. Ganesh Thorat.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Commerce Committee"
+    },
+    {
+      "name": "And all Faculty members",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Commerce Committee"
+    },
+    {
+      "name": "Mr. Mahesh Hazare.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Commerce Committee"
+    },  {
+      "name": "Mr. Navnath. Nagare.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Career Guidance and Counselling Centre (Career Katta)"
+    },
+    {
+      "name": "Mr. S. R. Dapse.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Career Guidance and Counselling Centre (Career Katta)"
+    },
+    {
+      "name": "Miss. G. Navale.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Career Guidance and Counselling Centre (Career Katta)"
+    },
+    {
+      "name": "Mr. G. A. Thorat.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Career Guidance and Counselling Centre (Career Katta)"
+    },
+    {
+      "name": "Miss. Prajakta Dhongade.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Career Guidance and Counselling Centre (Career Katta)"
+    },{
+      "name": "Mr. L. D. Dalvi.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Feedback Committee"
+    },
+    {
+      "name": "Miss. L.M. Mahale.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Feedback Committee"
+    },
+    {
+      "name": "All HoD.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Feedback Committee"
+    }, {
+      "name": "Dr. B. D. Wagh.",
+      "designation": "Vice Principal",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Mr. Ganesh Walunj.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Dr. V. B. Bairagi.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Mr. Mahendra Thakare.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Mr. L. D. Dalvi.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Mr. Sandip Kudnar.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },
+    {
+      "name": "Dr. Ganesh Walunj.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Alumnae Association"
+    },{
+      "name": "Dr. P. V. Nawale",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    },
+    {
+      "name": "Dr. S. C. Dandwate.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    },
+    {
+      "name": "Dr. B. D. Wagh.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    },
+    {
+      "name": "Dr. S. T. Rahane.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    },
+    {
+      "name": "Dr. P. B. Khaire",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    },
+    {
+      "name": "Rector.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Ladies Hostel Committee"
+    }, {
+      "name": "Dr. P. B. Khaire.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Yoga Committee"
+    },
+    {
+      "name": "Mr. A. L. Pokale.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Yoga Committee"
+    },
+    {
+      "name": "Dr. K. R. Dhakane.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Yoga Committee"
+    },
+    {
+      "name": "Mr. S. P. Kadlag.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Yoga Committee"
+    },
+    {
+      "name": "Dr. S. T. Rahane.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Yoga Committee"
+    }, {
+      "name": "Mr. S. B. Surve.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Remedial Committee"
+    },
+    {
+      "name": "Mr. Vikas Gunjal.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Remedial Committee"
+    },
+    {
+      "name": "Miss. N. A. Tamboli.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Remedial Committee"
+    },
+    {
+      "name": "Mr. Navnath Nagare",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Remedial Committee"
+    },{
+      "name": "Dr. G. R. Walunj.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Publicity Committee"
+    },
+    {
+      "name": "Miss. Reshma Sable.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Publicity Committee"
+    },
+    {
+      "name": "Mr. M. R. Satpute.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Publicity Committee"
+    },
+    {
+      "name": "Mr. Amol Taple.",
+      "designation": "Member",
+      "photo": "https://via.placeholder.com/100",
+      "subcommittee": "Publicity Committee"
+    }, {
+      "photo": "images/remedial/sb_surve.jpg",
+      "name": "Mr. S. B. Surve.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/remedial/vikas_gunjal.jpg",
+      "name": "Mr. Vikas Gunjal.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/remedial/na_tamboli.jpg",
+      "name": "Miss. N. A. Tamboli.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/remedial/navnath_nagare.jpg",
+      "name": "Mr. Navnath Nagare.",
+      "designation": "Member"
+    },{
+      "photo": "images/publicity/gr_walunj.jpg",
+      "name": "Dr. G. R. Walunj.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/publicity/reshma_sable.jpg",
+      "name": "Miss. Reshma Sable.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/publicity/mr_satpute.jpg",
+      "name": "Mr. M. R. Satpute.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/publicity/amol_taple.jpg",
+      "name": "Mr. Amol Taple.",
+      "designation": "Member"
+    },{
+      "photo": "images/website_committee/mv_thakare.jpg",
+      "name": "Mr. M. V. Thakare.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/website_committee/pb_mande.jpg",
+      "name": "Mr. P. B. Mande.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/website_committee/ld_dalvi.jpg",
+      "name": "Mr. L. D. Dalvi.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/website_committee/ds_thorat.jpg",
+      "name": "Mr. D. S. Thorat.",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/website_committee/rc_kadlag.jpg",
+      "name": "Mr. R. C. Kadlag.",
+      "designation": "Member"
+    },{
+      "photo": "images/grievance_committee/pawar_dinkar.jpg",
+      "name": "Pawar Dinkar Chintaman",
+      "designation": "Chairman"
+    },
+    {
+      "photo": "images/grievance_committee/khaire_pramod.jpg",
+      "name": "Khaire Pramod Bhausaheb",
+      "designation": "Member"
+    },
+    {
+      "photo": "images/grievance_committee/mahale_lalita.jpg",
+      "name": "Mahale Lalita Madhavnath",
+      "designation": "Member"
+    }
+  ]
+}

@@ -11,11 +11,11 @@ const NaacLayout = () => {
       <NaacBar />
       <div className="below">
         {/* Left Sidebar */}
-        <NaacSlider />
+        <NaacSlider />      
 
         {/* Right Content Area (changes based on route) */}
         <div className="right">
-          <Outlet /> {/* <-- This is where child pages will load */}
+          <Outlet />
         </div>
       </div>
     </div>

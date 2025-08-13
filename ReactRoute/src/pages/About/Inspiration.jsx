@@ -5,7 +5,7 @@ import "aos/dist/aos.css";
 import heroBg from "./assets/mit-campus.jpg";
 import inspirationImg from "./assets/Wagh_Sir.jpg";
 
-export default function Inspiration() {
+export default function Inspirations() {
   useEffect(() => {
     AOS.init({ duration: 1200 });
   }, []);

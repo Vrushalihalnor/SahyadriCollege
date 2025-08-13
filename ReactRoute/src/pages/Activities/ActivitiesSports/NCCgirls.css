@@ -1,0 +1,202 @@
+/* .committee-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.committee-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card-section {
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.card-heading {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.card-body {
+  font-size: 0.95rem;background-color: #d60000;
+  line-height: 1.6;display: flex; align-items: center; align-items: flex-start;
+}
+
+.hygiene-list {
+  padding-left: 20px;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.95rem;
+}
+
+.data-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #f2f2f2;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #f2f2f2;
+}
+.ncc-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.ncc-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.ncc-year {
+  margin-top: 30px;
+  font-size: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+.ncc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.ncc-table th,
+.ncc-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.ncc-table th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+.table-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.guest-lecture-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.guest-lecture-table th,
+.guest-lecture-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.guest-lecture-table th {
+  background-color: #f2f2f2;
+}
+.scholarship-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.scholarship-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.scholarship-table th,
+.scholarship-table td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  vertical-align: top;
+}
+
+.scholarship-table th {
+  background-color: #d60000;
+  color: white;
+  text-align: left;
+}
+
+.scholarship-table td ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.scholarship-table td li {
+  margin-bottom: 6px;
+} */
+.table-container {
+  overflow-x: auto;margin-bottom: 20px;margin-top: 20px;
+}.committee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.committee-table th,
+.committee-table td {
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 15px;
+  /* Removed border-left */
+}
+
+.committee-table th {
+  background-color: #cfedd3;
+  color: #3B8C47;
+  font-weight: bold; width: 700px;margin-bottom: 20px;
+}#card-body{
+ display: flex;align-items: flex-start; justify-content: flex-start;
+}

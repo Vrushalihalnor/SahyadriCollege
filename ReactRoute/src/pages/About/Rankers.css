@@ -1,0 +1,140 @@
+.toppers-page {
+  font-family: 'Poppins', sans-serif;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+   overflow-x: hidden;
+}
+
+/* HERO */
+.toppers-hero {
+  width: 100vw;
+  background: url('./assets/campus.jpg') center/cover no-repeat;
+  height: 350px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* INTRO */
+.toppers-intro {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.toppers-intro h2 {
+  font-size: 2rem;
+  color: #3B8C47;
+  margin-bottom: 20px;
+}
+
+.toppers-intro p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* STATS */
+.toppers-stats {
+  padding: 40px 10%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  background: #f9fafb;
+}
+
+.stat-card {
+  background: #fff;
+  width: 250px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  color: #3B8C47;
+  margin-bottom: 10px;
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  margin: 10px 0;
+  color: #3B8C47;
+}
+
+/* TOPPERS LIST */
+.toppers-list {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.toppers-list h2 {
+  font-size: 2rem;
+  color: #3B8C47;
+  margin-bottom: 40px;
+}
+
+.toppers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.topper-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #3B8C47;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.topper-card:hover {
+  background: #3B8C47;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+.topper-icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+/* HIGHLIGHT */
+.toppers-highlight {
+  padding: 50px 15%;
+  background: #f9fafb;
+  text-align: center;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: #3B8C47;
+}

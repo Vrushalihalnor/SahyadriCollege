@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Introduction to React",
+    "author": "Dan Abramov",
+    "price": "₹500",
+    "copies": 4,
+    "image": "/charlote.jpg"
+  },
+  {
+    "title": "Mastering JavaScript",
+    "author": "Kyle Simpson",
+    "price": "₹600",
+    "copies": 2,
+    "image": "/harry.jpg"
+  },
+  {
+    "title": "Python for Beginners",
+    "author": "Guido van Rossum",
+    "price": "₹450",
+    "copies": 3,
+    "image": "/lion.jpg"
+  },
+  {
+    "title": "Database Systems",
+    "author": "C.J. Date",
+    "price": "₹700",
+    "copies": 1,
+    "image": "/charlote.jpg"
+  },  {
+    "title": "Introduction to React",
+    "author": "Dan Abramov",
+    "price": "₹500",
+    "copies": 4,
+    "image": "/charlote.jpg"
+  },
+  {
+    "title": "Mastering JavaScript",
+    "author": "Kyle Simpson",
+    "price": "₹600",
+    "copies": 2,
+    "image": "/harry.jpg"
+  },
+  {
+    "title": "Python for Beginners",
+    "author": "Guido van Rossum",
+    "price": "₹450",
+    "copies": 3,
+    "image": "/lion.jpg"
+  },
+  {
+    "title": "Database Systems",
+    "author": "C.J. Date",
+    "price": "₹700",
+    "copies": 1,
+    "image": "/charlote.jpg"
+  }
+]

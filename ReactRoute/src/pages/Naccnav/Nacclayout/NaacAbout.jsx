@@ -1,15 +1,23 @@
-import React from "react";
-import "./NaacAbout.css";
+import React, { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
+import styles from "./NaacAbout.module.css";
 
 function NaacAbout() {
-  return (
-    <>
-      <h3 className="right-title">Welcome To NAAC / IQAC</h3>
-      <hr />
+  useEffect(() => {
+    AOS.init({ duration: 1000, once: true });
+  }, []);
 
-      <section className="gray">
-        <div className="th">About NAAC / IQAC</div>
-        <div className="break"></div>
+  return (
+    <div className={styles.naacAbout}>
+      <h3 className={styles.rightTitle} data-aos="fade-up">
+        Welcome To NAAC / IQAC
+      </h3>
+      {/* <hr className={styles.hr} data-aos="fade-up" /> */}
+
+      <section className={styles.gray} data-aos="fade-up">
+        <div className={styles.th}>About NAAC / IQAC</div>
+        <div className={styles.break}></div>
         <p>
           As per the guidelines by The National Assessment and Accreditation
           Council (NAAC), the institution formed the Internal Quality Assurance
@@ -20,9 +28,9 @@ function NaacAbout() {
         </p>
       </section>
 
-      <section className="gray">
-        <h4 className="th">Quality Policy of IQAC</h4>
-        <div className="break"></div>
+      <section className={styles.gray} data-aos="fade-up">
+        <h4 className={styles.th}>Quality Policy of IQAC</h4>
+        <div className={styles.break}></div>
         <ul>
           <li>
             Ensuring timely, efficient and progressive performance of academic,
@@ -49,8 +57,8 @@ function NaacAbout() {
           </li>
         </ul>
       </section>
-    </>
+    </div>
   );
 }
 
-export default NaacAbout
+export default NaacAbout;

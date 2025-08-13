@@ -1,0 +1,93 @@
+/* Wrapper */
+.activities-wrapper {
+  background: #ffffff;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Section Headings */
+.activities-heading {
+  color: #2e7d32; /* Deep green */
+  font-size: 28px;
+  font-weight: 700;
+  text-align: left;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 8px;
+  width: 100%;
+}
+
+/* List Container */
+.activities-list {
+  width: 100%;
+  padding: 0 20px;display: flex; flex-direction: column; gap: 8px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Styling */
+/* Card Styling */
+.activities-card {
+  width: 1100px;
+  border-left: 8px solid #2e7d32;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+ height: 50px; /* Reduced height */
+  display: flex;
+  align-items: center;
+  background: #fff;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  cursor: default;
+}
+
+.activities-card-body {
+  font-size: 15px; /* Slightly smaller text */
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 6px 12px; /* Reduced padding */
+  width: 100%;
+  color: #191919;
+}
+
+
+.activities-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Card Body */
+.activities-card-body {
+  font-size: 18px;
+  font-weight: 500;
+  display: flex; 
+  align-items: center;
+  padding: 10px 15px;
+  width: 100%;
+  color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .activities-wrapper {
+    padding: 20px 10px;
+  }
+
+  .activities-heading {
+    font-size: 22px;
+  }
+
+  .activities-card {
+    border-left: 6px solid #2e7d32;
+    min-height: 20px;
+  }
+
+  .activities-card-body {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+}

@@ -1,0 +1,98 @@
+/* Container */
+.cec-container,
+.committee-container {
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* Title */
+.cec-title,
+.committee-title {
+  color: #3b8c47;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Horizontal line under title */
+.cec-underline,
+.committee-underline {
+  height: 3px;
+  background-color: #3b8c47;
+  border: none;
+  margin: 0 auto 20px auto;
+  width: 60px;
+}
+
+/* Card style */
+.cec-card,
+.committee-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+/* Section Headings */
+.cec-heading,
+.committee-heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3b8c47;
+  margin-bottom: 10px;
+}
+
+/* Tables */
+.cec-table,
+.committee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.cec-table th,
+.cec-table td,
+.committee-table th,
+.committee-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.cec-table th,
+.committee-table th {
+  background-color: #3b8c47;
+  color: white;
+}
+
+.cec-table tr:nth-child(even),
+.committee-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cec-container,
+  .committee-container {
+    padding: 10px;
+  }
+
+  .cec-table,
+  .committee-table {
+    font-size: 14px;
+  }
+
+  .cec-title,
+  .committee-title {
+    font-size: 22px;
+  }
+
+  .cec-heading,
+  .committee-heading {
+    font-size: 18px;
+  }
+}

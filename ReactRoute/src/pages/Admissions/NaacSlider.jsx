@@ -8,17 +8,17 @@ function NaacSlider() {
       <div className="sidebar-container">
         <ul>
           <li>
-            <NavLink to="/">
+            <NavLink to="/NaacAbout">
             ABOUT NAAC / IQAC
             </NavLink>
           </li>
           <li>
-            <NavLink to="/iqac">
+            <NavLink to="/NaacIqac">
             IQAC Committee
             </NavLink>
           </li>
           <li>
-            <NavLink to="/ssr">
+            <NavLink to="/ssr-docs">
             SSR Documents
             </NavLink>
           </li>

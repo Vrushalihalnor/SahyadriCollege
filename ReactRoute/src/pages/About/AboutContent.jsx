@@ -12,7 +12,7 @@ import gallery1 from "./assets/mit-campus.jpg";
 import gallery2 from "./assets/mit-campus.jpg";
 import gallery3 from "./assets/mit-campus.jpg";
 
-export default function About() {
+export default function Aboutus() {
   useEffect(() => {
     AOS.init({ duration: 1200 });
   }, []);

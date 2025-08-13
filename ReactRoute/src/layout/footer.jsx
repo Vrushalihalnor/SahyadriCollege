@@ -1,13 +1,13 @@
 import React from "react";
-import "./footer.css";
+import styles from "./footer.module.css";
 import { FaFacebookF, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
 
- export const Footer = () => {
+export const Footer = () => {
   return (
-    <footer className="main-footer">
-      <div className="footer-container">
+    <footer className={styles.mainFooter}>
+      <div className={styles.footerContainer}>
         {/* About */}
-        <div className="footer-column">
+        <div className={styles.footerColumn}>
           <h3>About Sahyadri</h3>
           <p>
             Sahyadri College of Arts, Commerce & Science, affiliated to the University of Mumbai, is dedicated to nurturing talent through quality education.
@@ -15,7 +15,7 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
         </div>
 
         {/* Quick Links */}
-        <div className="footer-column">
+        <div className={styles.footerColumn}>
           <h3>Quick Links</h3>
           <ul>
             <li><a href="/">Home</a></li>
@@ -27,7 +27,7 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
         </div>
 
         {/* Contact Info */}
-        <div className="footer-column">
+        <div className={styles.footerColumn}>
           <h3>Contact</h3>
           <p>Sahyadri College</p>
           <p>Kolhapur, Maharashtra</p>
@@ -36,23 +36,21 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
         </div>
 
         {/* Social Media */}
-        <div className="footer-column">
+        <div className={styles.footerColumn}>
           <h3>Follow Us</h3>
-          <div className="social-icons">
-            <a href="facebook.com"><FaFacebookF /></a>
-            <a href="facebook.com"><FaInstagram /></a>
-            <a href="facebook.com"><FaTwitter /></a>
-            <a href="facebook.com"><FaYoutube /></a>
+          <div className={styles.socialIcons}>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><FaFacebookF /></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"><FaTwitter /></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><FaYoutube /></a>
           </div>
         </div>
       </div>
 
       {/* Footer Bottom */}
-      <div className="footer-bottom">
+      <div className={styles.footerBottom}>
         <p>&copy; {new Date().getFullYear()} Sahyadri College. All rights reserved.</p>
       </div>
     </footer>
   );
 };
-
-

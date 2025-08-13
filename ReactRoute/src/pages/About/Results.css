@@ -1,0 +1,146 @@
+.results-container {
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 8%;
+  background: linear-gradient(135deg, #f0fdf4, #d9f2e6);
+  text-align: center;
+}
+
+.results-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #3B8C47;
+  margin-bottom: 10px;
+}
+
+.results-subtitle {
+  font-size: 1.2rem;
+  color: #475569;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #3B8C47;
+  margin: 40px 0 20px;
+  text-align: left;
+}
+
+/* Glass Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Flex Cards */
+.results-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.results-card {
+  width: 230px;
+  padding: 25px 15px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.results-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.card-icon {
+  font-size: 3rem;
+  color: #3B8C47;
+  margin-bottom: 12px;
+}
+
+.results-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #3B8C47;
+  margin-bottom: 12px;
+}
+
+.view-btn {
+  padding: 10px 18px;
+  background: #3B8C47;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #2e6a36;
+}
+
+/* Accordion */
+.summary-section {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.summary-card {
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 22px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #3B8C47;
+  background: rgba(240, 255, 244, 0.9);
+}
+
+.summary-header:hover {
+  background: rgba(224, 245, 232, 1);
+}
+
+.toggle-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.summary-list {
+  padding: 10px 30px 20px;
+  list-style: none;
+}
+
+.summary-list li {
+  font-size: 1rem;
+  color: #374151;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-list li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .results-row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
